@@ -24,7 +24,9 @@ Write a message in Egyptian-inflected Modern Standard Arabic reporting a shipped
 - Distinguish clearly between a **display bug** (numbers/data were always correct, only what's shown was wrong) and a **data/money bug** (an actual figure was wrong) — this distinction is the single most important sentence in the message, because it tells the client whether to worry about past numbers.
 - Short paragraphs, one idea each. Use line breaks generously — this is a message to be read on a phone, not a report to be filed.
 
-## Reference examples (the client's own approved tone — study these before writing)
+## Reference examples (illustrative — one client's approved messages)
+
+Match their tone, level of detail, and honesty, not their length or wording. The IDs, names, and English terms in them (**Staging**, **Leg**) belong to this client. Use only vocabulary the current client uses.
 
 Full technical/complex feature (return rent correction — explains a 155-call-site refactor in terms of "why this took so long" without ever naming a call site):
 
@@ -40,7 +42,7 @@ Full technical/complex feature (return rent correction — explains a 155-call-s
 >
 > **ملاحظة مهمة:** هذه الخاصية تضمن أن جميع **التصحيحات الجديدة** ستكون صحيحة ومتسقة في كل أجزاء النظام، لكنها **لا تقوم بتصحيح المرتجعات القديمة تلقائيًا**. أي مرتجع تم تسجيله بشكل خاطئ في الماضي يحتاج إلى تصحيحه من شاشة التصحيحات، لأن معرفة ما حدث فعليًا تعتمد على الشخص المسؤول، وليس على النظام.
 
-Small, contained display-only bug fix (semi-wholesaler misattribution — the client's own refined version, which is the target quality bar):
+Small, contained display-only bug fix (semi-wholesaler misattribution — the client's own refined version, a good reference for tone and level of detail):
 
 > اكتشفنا وصححنا مشكلة في **عرض اسم شبه الجملة** داخل شاشة **تصحيحات المرتجعات**، والتصحيح أصبح موجودًا الآن على **Staging**.
 >
